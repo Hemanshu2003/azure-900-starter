@@ -146,6 +146,14 @@ git push azure master
 ✔ Azure builds automatically\
 ✔ App goes live 🚀 - Reload the webapp changes will be reflected.
 
+![image-ftps-credentials](https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/live-app.png)
 
+---
 
+## Contact
+
+For questions, feedback, or support, please email **hemanshu.waghmare@gmail.com**.
+> Feel free to modify this template to fit your project's specifics and branding.
+
+### 🚀 Happy Deploying!!
 
