@@ -25,7 +25,7 @@ What this Application will have?
     ├── .gitignore
     │
     ├── templates/
-    │   └── index.html
+        └── index.html
  
 
 
@@ -95,7 +95,9 @@ CREATE TABLE todos (
 |  | Pricing Plan | Basic B1 (100 total ACU, 1.75 GB memory, 1 vCPU) |
 
 3. Click on Default Domain: `hemanshu-todo-app.azurewebsites.net`.
-![image-web-app]("")
+
+![image-web-app]("https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/web-app-interface.png")
+
 4. Set Application Settings (Environment variables), add Variable + Apply.
 
 ```txt
@@ -108,7 +110,8 @@ DB_NAME     = tododb
 ## Step 4: Deploy Using Local Git
 
 1. Goto General settings of Web App →  Configuration (preview) →  check box these changes and save.
-![image-configuration-preview]("")
+
+![image-configuration-preview]("https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/config-preview-git-local.png")
 
 2. Azure Portal → Web App → Deployment Center
 - Source: Local Git
@@ -129,10 +132,10 @@ git push azure master
 - Navigate to `Local Git/ FTPS Credentials`.
 - copy `Local Git username` and `Password`
 
-![image-ftps-credentials]("")
+![image-ftps-credentials]("https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/ftps-credentials.png")
 
 ✔ Azure builds automatically\
-✔ App goes live 🚀 - Reload the webapp changes will be reflected.\
+✔ App goes live 🚀 - Reload the webapp changes will be reflected.
 
 
 
