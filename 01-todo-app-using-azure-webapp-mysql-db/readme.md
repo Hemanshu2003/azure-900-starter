@@ -14,6 +14,7 @@ What this Application will have?
 ✔ Clean UI using **Bootstrap**\
 ✔ Refresh button after adding To‑Do
 
+---
 
 ## 📁 Project Structure
 
@@ -27,13 +28,15 @@ What this Application will have?
     ├── templates/
         └── index.html
  
-
+---
 
 ## Step 1: Clone this Repo into your local machine.
 ```bash 
 git clone https://github.com/Hemanshu2003/azure-900-starter.git
 cd 01-todo-app-using-azure-webapp-mysql-db
 ```
+
+---
 
 ## Step 2: Create Azure MySQL Database
 
@@ -78,6 +81,8 @@ CREATE TABLE todos (
 );
 ```
 
+---
+
 ## Step 3: Configure Azure Web App
 
 1. Go to `App Service` →  Create Web App.
@@ -96,7 +101,7 @@ CREATE TABLE todos (
 
 3. Click on Default Domain: `hemanshu-todo-app.azurewebsites.net`.
 
-![image-web-app]("https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/web-app-interface.png")
+![image-web-app](https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/web-app-interface.png)
 
 4. Set Application Settings (Environment variables), add Variable + Apply.
 
@@ -107,11 +112,13 @@ DB_PASSWORD = yourpassword
 DB_NAME     = tododb
 ```
 
+---
+
 ## Step 4: Deploy Using Local Git
 
 1. Goto General settings of Web App →  Configuration (preview) →  check box these changes and save.
 
-![image-configuration-preview]("https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/config-preview-git-local.png")
+![image-configuration-preview](https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/config-preview-git-local.png)
 
 2. Azure Portal → Web App → Deployment Center
 - Source: Local Git
@@ -132,7 +139,9 @@ git push azure master
 - Navigate to `Local Git/ FTPS Credentials`.
 - copy `Local Git username` and `Password`
 
-![image-ftps-credentials]("https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/ftps-credentials.png")
+![image-ftps-credentials](https://github.com/Hemanshu2003/azure-900-starter/blob/main/01-todo-app-using-azure-webapp-mysql-db/assets/ftps-credentials.png)
+
+---
 
 ✔ Azure builds automatically\
 ✔ App goes live 🚀 - Reload the webapp changes will be reflected.
